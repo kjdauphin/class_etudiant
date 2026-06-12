@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1781250560 source:/home/kabeya/Desktop/network/Etudiant/main.cpp
+	<iostream>
+	"etudiant.h"
+
+1781250688 /home/kabeya/Desktop/network/Etudiant/include/etudiant.h
+	"cours.h"
+	<iostream>
+
+1781249145 /home/kabeya/Desktop/network/Etudiant/include/cours.h
+	<iostream>
+	"faculty.h"
+
+1781248669 /home/kabeya/Desktop/network/Etudiant/include/faculty.h
+	"date.h"
+	<iostream>
+
+1781238550 /home/kabeya/Desktop/network/Etudiant/include/date.h
+	<iostream>
+
